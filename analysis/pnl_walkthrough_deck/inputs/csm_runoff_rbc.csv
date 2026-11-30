@@ -1,0 +1,13 @@
+peer,company,entity_basis,as_of,segment_line,contract_type,band,band_start_yr,band_end_yr,value_mm,source_file,line_ref
+RBC,RBC Life,RBC group (Royal Bank of Canada consolidated; Note 15 insurance and reinsurance),2025-10-31,,insurance_issued,1 to 5 year,1.0,5.0,-814.0,rbc_2025ar_en.txt,14903
+RBC,RBC Life,RBC group (Royal Bank of Canada consolidated; Note 15 insurance and reinsurance),2025-10-31,,insurance_issued,5 to 10 years,5.0,10.0,-634.0,rbc_2025ar_en.txt,14903
+RBC,RBC Life,RBC group (Royal Bank of Canada consolidated; Note 15 insurance and reinsurance),2025-10-31,,insurance_issued,Thereafter,10.0,,-806.0,rbc_2025ar_en.txt,14903
+RBC,RBC Life,RBC group (Royal Bank of Canada consolidated; Note 15 insurance and reinsurance),2025-10-31,,insurance_issued,Within 1 year,0.0,1.0,-222.0,rbc_2025ar_en.txt,14903
+RBC,RBC Life,RBC group (Royal Bank of Canada consolidated; Note 15 insurance and reinsurance),2025-10-31,,reinsurance_held,1 to 5 year,1.0,5.0,213.0,rbc_2025ar_en.txt,14905
+RBC,RBC Life,RBC group (Royal Bank of Canada consolidated; Note 15 insurance and reinsurance),2025-10-31,,reinsurance_held,5 to 10 years,5.0,10.0,167.0,rbc_2025ar_en.txt,14905
+RBC,RBC Life,RBC group (Royal Bank of Canada consolidated; Note 15 insurance and reinsurance),2025-10-31,,reinsurance_held,Thereafter,10.0,,226.0,rbc_2025ar_en.txt,14905
+RBC,RBC Life,RBC group (Royal Bank of Canada consolidated; Note 15 insurance and reinsurance),2025-10-31,,reinsurance_held,Within 1 year,0.0,1.0,68.0,rbc_2025ar_en.txt,14905
+RBC,RBC Life,RBC group (Royal Bank of Canada consolidated; Note 15 insurance and reinsurance),2025-10-31,,total,1 to 5 year,1.0,5.0,-601.0,rbc_2025ar_en.txt,14906
+RBC,RBC Life,RBC group (Royal Bank of Canada consolidated; Note 15 insurance and reinsurance),2025-10-31,,total,5 to 10 years,5.0,10.0,-467.0,rbc_2025ar_en.txt,14906
+RBC,RBC Life,RBC group (Royal Bank of Canada consolidated; Note 15 insurance and reinsurance),2025-10-31,,total,Thereafter,10.0,,-580.0,rbc_2025ar_en.txt,14906
+RBC,RBC Life,RBC group (Royal Bank of Canada consolidated; Note 15 insurance and reinsurance),2025-10-31,,total,Within 1 year,0.0,1.0,-154.0,rbc_2025ar_en.txt,14906
