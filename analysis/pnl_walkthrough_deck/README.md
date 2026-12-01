@@ -21,13 +21,17 @@ Every slide tags its numbers.
   LICAT-point and trigger levels on A1 are proposals from the Oct 2026 CIO risk appetite draft.
 
 ## Build
-    uv run --with pandas --with python-pptx python build_deck.py
+    uv run --with pandas --with python-pptx --with pillow python build_native.py
+    soffice --headless --convert-to pdf rbci-pnl-walkthrough.pptx
 
-Charts and diagrams are inline SVG in HTML pages (1280 x 720), printed with the preinstalled Playwright
-Chromium; the pptx carries native title and source text with each slide body as a 2x image (the
-project's house style; see `charts.py`, copied from `analysis/summary_deck_alm`, and `diagrams.py`).
-The build asserts that RBC Life's capital resources / buffer tie to the filed LICAT ratio and that the
-CSM release schedule totals $1,802MM, and prints `OVERFLOW []` when every slide fits.
+Every element is a native, editable PowerPoint object (Abid's request, Dec 1, 2026): text boxes,
+autoshapes and connectors for the infographics, native tables for the calculators, and native bar,
+column and XY charts whose data sits in the embedded workbook (right-click > Edit Data). No slide body
+is an image. `pptx_kit.py` holds the helpers on a 1280 x 720 px canvas; Pillow is only used to measure
+text widths so badges sit beside card headings. The build asserts that RBC Life's capital resources /
+buffer tie to the filed LICAT ratio and that the CSM release schedule totals $1,802MM. The PDF is a
+LibreOffice render of the pptx. The first, image-based version (HTML/SVG printed with Chromium,
+`build_deck.py`) is in git history at commit 53f7858.
 
 ## Method notes
 - LICAT effects use RBC Life's public resources ($5,505MM) and buffer ($4,171MM) at Oct 31, 2025 and the
